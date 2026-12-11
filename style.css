@@ -25,13 +25,14 @@ header {
 
 .menu {
   all: unset;
-  list-style: none;
 }
 
 .menu ul {
+  list-style: none;
   display: flex;
   flex-direction: column;
   gap: 0.3rem;
+  margin: 0.8rem auto;
 }
 
 section {
@@ -62,7 +63,6 @@ table {
   table-layout: auto;
   border-collapse: collapse;
   border: solid 2px #181616;
-  width: 90%;
 }
 th,
 td {
@@ -95,4 +95,12 @@ tbody tr:nth-child(odd):hover {
 tbody tr:nth-child(even):hover {
   background-color: #eacd77;
   color: #181616;
+}
+
+@media (min-width: 768px) {
+  .menu ul {
+    flex-direction: row;
+    gap: 20px;
+    justify-content: space-around;
+  }
 }
