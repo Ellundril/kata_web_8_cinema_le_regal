@@ -7,8 +7,6 @@
 body {
   font-family: Verdana, Geneva, Tahoma, sans-serif;
   font-size: 1.2rem;
-  max-width: 70vw;
-  min-width: fit-content;
   margin: 1rem auto;
 }
 
@@ -35,14 +33,17 @@ header {
   margin: 0.8rem auto;
 }
 
-section {
+.section {
   margin: 0 0 1rem 10px;
   display: flex;
   flex-direction: column;
   gap: 1rem;
   align-items: center;
 }
-
+#programme h2 {
+  text-align: center;
+  margin-bottom: 1rem;
+}
 li a {
   all: unset;
   color: #f0dea6;
@@ -55,10 +56,14 @@ li a:focus-visible {
   border-radius: 5px;
 }
 
-.section-services li {
+.section .services li {
   margin-left: 1.5rem;
 }
-
+.tableau-container {
+  display: block;
+  overflow-x: auto;
+  align-items: center;
+}
 table {
   table-layout: auto;
   border-collapse: collapse;
@@ -97,10 +102,19 @@ tbody tr:nth-child(even):hover {
   color: #181616;
 }
 
+img {
+  max-width: 100vw;
+}
+
 @media (min-width: 768px) {
   .menu ul {
     flex-direction: row;
     gap: 20px;
     justify-content: space-around;
+  }
+}
+@media (min-width: 1024px) {
+  body {
+    max-width: 70vw;
   }
 }
